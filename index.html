@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cover Letter - Level 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1><span> ✉ AI Cover Letter</span></h1>
+        </header>
+
+        <main class="card">
+            <div class="form-group">
+                <div class="row">
+                    <input type="text" id="candidateName" placeholder="Candidate Name">
+                    <input type="text" id="jobRole" placeholder="Job Role">
+                </div>
+                <input type="text" id="companyName" placeholder="Company Name">
+                <textarea id="keySkills" placeholder="Enter your key skills..."></textarea>
+                
+                <button id="generateBtn">Generate Letter ✨</button>
+            </div>
+
+            <div id="resultSection" class="result-box hidden">
+                <div class="result-header">
+                    <h3>Generated Result:</h3>
+                    <button id="copyBtn">📋 Copy to Clipboard</button>
+                </div>
+                <div id="letterOutput" class="output-content"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

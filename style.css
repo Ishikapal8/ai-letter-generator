@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 span {
+    color: #2563eb;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+button#generateBtn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button#generateBtn:hover {
+    background: #1d4ed8;
+}
+
+.result-box {
+    margin-top: 30px;
+    border-top: 2px dashed #e2e8f0;
+    padding-top: 20px;
+}
+
+.hidden { display: none; }
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.output-content {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 8px;
+    font-style: italic;
+    white-space: pre-line;
+    color: #334155;
+    line-height: 1.6;
+}
+
+#copyBtn {
+    background: none;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+#copyBtn.success {
+    background: #22c55e;
+    color: white;
+    border-color: #22c55e;
+}
